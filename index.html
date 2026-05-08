@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Wizards Tavern Online</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <h1>Wizards Tavern Online</h1>
+
+    <input type="text" id="playerName" placeholder="Enter Name">
+
+    <button onclick="joinGame()">Join Game</button>
+
+    <hr>
+
+    <div id="players"></div>
+
+
+
+
+
+    <!-- Firebase -->
+
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
+
+    <script>
+
+        const firebaseConfig = {
+
+            apiKey: "AIzaSyBePXek7VW05ojs2RWNG8RR0UswbY-8CCE",
+
+            authDomain: "wiztavonline.firebaseapp.com",
+
+            databaseURL: "https://wiztavonline-default-rtdb.firebaseio.com",
+
+            projectId: "wiztavonline",
+
+            storageBucket: "wiztavonline.firebasestorage.app",
+
+            messagingSenderId: "813911200155",
+
+            appId: "1:813911200155:web:a2c00078e1efb58b0d113e"
+
+        };
+
+        firebase.initializeApp(firebaseConfig);
+
+    </script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
